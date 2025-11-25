@@ -8,6 +8,8 @@
 پنل گفت‌وگو/داوری و اختتامیه: حضوری، پنج‌شنبه ۸ آبان ۱۴۰۴  
 این رویداد با حمایت پارک فناوری پردیس برگزار می‌شود و جوایز نقدی و غیرنقدی هیجان‌انگیزی برای تیم‌های برتر در نظر گرفته شده است.
 
+🔗 [مشاهده صفحه رسمی مسابقه در Quera](https://quera.org/contest/assignments/84381/problems)
+
 ---
 
 ## About the Competition
@@ -18,3 +20,5 @@ If you're passionate about AI and data processing competitions, we highly encour
 - **Discussion Panel / Judging & Closing Ceremony**: Onsite, **Thursday, October 30, 2025**  
 
 This event is supported by **Pardis Technology Park** and exciting cash and non-cash prizes are prepared for the top teams.
+
+🔗 [View the official competition page on Quera](https://quera.org/contest/assignments/84381/problems)
